@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Benz | Luxo Progressivo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="preloader">
+        <div class="star-container">
+            <i class="fas fa-certificate star-icon"></i>
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="mercedes-benz-logo.png" alt="Mercedes Logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#modelos">Modelos</a></li>
+            <li><a href="#tecnologia">Inovação</a></li>
+            <li><a href="configurador.html" class="btn-configurador">configurador</a></li> 
+        </ul>
+        <div class="menu-toggle" id="menu-hamburguer"><i class="fas fa-bars"></i></div>
+        <div id="menu-lateral" class="nav-menu">
+            <button id="fechar-menu">&times;</button>
+            <a href="#home">Início</a>
+            <a href="#modelos">Modelos</a>
+            <a href="#tecnologia">Inovação</a>
+            <a href="configurador.html">Configurador</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero" style="background-image: url('plano\ de\ fundo\ mercedes.jpg');">
+        <div class="hero-content">
+            <h1>O Futuro é Elétrico.</h1>
+            <p>Conheça a nova linha EQS: a definição de luxo sustentável.</p>
+            <div class="hero-btns">
+                <a href="#" class="btn-primary">Saiba Mais</a>
+                <a href="test-drive.html" class="btn-secondary">Test Drive</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="modelos" class="models-grid">
+        <h2 class="section-title">Modelos em Destaque</h2>
+        <div class="container">
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=1000');"></div>
+                <h3>Classe G</h3>
+                <p>O ícone off-road reinventado.</p>
+                <div class="card"></div>
+                <a href="class-g.html" target="_blank" class="btn-card-hover">Explorar Detalhes</a>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('amg\ gt.jfif');"></div>
+                <h3>AMG GT</h3>
+                <p>Performance pura das pistas para as ruas.</p>
+                <div class="card"></div>
+                <a href="classe-gt.html" target="_blank" class="btn-card-hover">Explorar Detalhes</a>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('2025-mercedes-eqs.jpg');"></div>
+                <h3>EQS Sedan</h3>
+                <p>Inteligência elétrica superior.</p>
+                <div class="card"></div>
+                <a href="mercedes-eqs.html" target="_blank" class="btn-card-hover">Explorar Detalhes</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="test-drive" class="test-drive-section">
+        <div class="test-drive-container">
+            <div class="test-drive-content">
+                <h2>Sinta o Poder</h2>
+                <p>A experiência definitiva atrás do volante espera por você. Agende seu Test Drive exclusivo.</p>
+                
+                <form class="test-drive-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Nome Completo" required>
+                        <input type="email" placeholder="E-mail" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <select required>
+                            <option value="" disabled selected>Selecione o Modelo</option>
+                            <option value="classe-g">Mercedes-Benz Classe G</option>
+                            <option value="amg-gt">Mercedes-AMG GT</option>
+                            <option value="eqs">Mercedes-EQS Sedan</option>
+                        </select>
+                        <input type="tel" placeholder="Telefone">
+                    </div>
+    
+                    <button type="submit" class="btn-submit">Confirmar Agendamento</button>
+                </form>
+            </div>
+        </div>
+        <section id="tecnologia" class="tech-detail">
+            <div class="glow-effect"></div>
+            <div class="container-tech">
+                <div class="tech-visual">
+                    <img src="eqs interior site.jfif" alt="MBUX Hyperscreen">
+                </div>
+                
+                <div class="tech-text">
+                    <span class="tech-subtitle">Liderança Tecnológica</span>
+                    <h2>MBUX Hyperscreen</h2>
+                    <p>Uma tela curva que se estende por quase toda a largura do painel. Inteligência artificial que aprende suas preferências.</p>
+                    
+                    <ul class="tech-features">
+                        <li><i class="fas fa-brain"></i> IA Adaptativa</li>
+                        <li><i class="fas fa-layer-group"></i> 3 Camadas de Display</li>
+                        <li><i class="fas fa-fingerprint"></i> Autenticação Biométrica</li>
+                    </ul>
+        
+                    <div class="tech-quote">
+                        "Não é apenas tecnologia, é uma extensão dos seus sentidos."
+                    </div>
+                </div>
+            </div>
+        </section>    
+    </section>
+
+    <footer>
+        
+        <p>&copy; 2026 Mercedes-Benz Brasil. Todos os direitos reservados.</p>
+
+    </footer>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

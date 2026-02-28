@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Test Drive | Mercedes-Benz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="page-test-drive">
+    <div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="mercedes-benz-logo.png" alt="Mercedes Logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#modelos">Modelos</a></li>
+            <li><a href="test-drive.html" class="active">Test Drive</a></li>
+        </ul>
+    </nav>
+
+    <main class="form-wrapper">
+        <div class="form-container">
+            <div class="form-header">
+                <h1>Agende sua Experiência</h1>
+                <p>Preencha os dados abaixo e nossa equipe entrará em contato para confirmar sua reserva.</p>
+            </div>
+
+            <form id="main-test-drive-form">
+                <div class="input-row">
+                    <div class="input-box">
+                        <label>Nome Completo</label>
+                        <input type="text" placeholder="Digite seu nome" required>
+                    </div>
+                    <div class="input-box">
+                        <label>E-mail</label>
+                        <input type="email" placeholder="seu@email.com" required>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-box">
+                        <label>Telefone</label>
+                        <input type="tel" placeholder="(00) 00000-0000" required>
+                    </div>
+                    <div class="input-box">
+                        <label>Selecione o Veículo</label>
+                        <select required>
+                            <option value="">Escolha um modelo...</option>
+                            <option value="classe-g">Mercedes-Benz Classe G</option>
+                            <option value="amg-gt">Mercedes-AMG GT</option>
+                            <option value="eqs">Mercedes-EQS Sedan</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-box">
+                    <label>Unidade de Preferência</label>
+                    <select required>
+                        <option value="sp">São Paulo - Av. Europa</option>
+                        <option value="rj">Rio de Janeiro - Barra</option>
+                        <option value="cur">Curitiba - Batel</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-confirm">Solicitar Agendamento</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
