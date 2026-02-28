@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-AMG GT | Performance Pura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body id="top">
+    <div id="inicio"></div>
+    <div class="cursor-dot"></div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div id="preloader">
+        <div class="star-container">
+            <i class="fas fa-certificate star-icon"></i>
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+        <img src="mercedes-benz-logo.png" alt="AMG Logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#performance" class="nav-performance">Performance</a></li>
+            <li><a href="#orcamento" class="btn-highlight">Solicitar Cotação</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-gt">
+        <div class="hero-overlay">
+            <span class="badge">AMG Performance</span>
+            <h1>Mercedes-AMG GT</h1>
+            <p>Criado por pilotos. Construído para a emoção.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <strong>3.2s</strong>
+                    <span>0-100 km/h</span>
+                </div>
+                <div class="stat">
+                    <strong>315 km/h</strong>
+                    <span>Velo. Máxima</span>
+                </div>
+                <div class="engine-sound-container">
+                    <button onclick="playEngineSound()" class="btn-sound">
+                        <i class="fas fa-volume-up"></i> Ouvir o V8 Biturbo
+                    </button>
+                    <audio id="engine-audio" src="freesound_community-s63-amg-v8-engine-revs-41131.mp3"></audio>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="tech-specs">
+        <div class="specs-grid">
+            <div class="spec-card">
+                <div class="spec-icon">
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <h3>V8 Biturbo</h3>
+                <p>4.0L de pura potência com cárter seco para máxima lubrificação em curvas.</p>
+            </div>
+    
+            <div class="spec-card">
+                <div class="spec-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>585 CV</h3>
+                <p>Uma aceleração bruta que te leva de 0 a 100 km/h em apenas 3.6 segundos.</p>
+            </div>
+    
+            <div class="spec-card">
+                <div class="spec-icon">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <h3>Aerodinâmica</h3>
+                <p>Sistema AIRPANEL ativo que regula o fluxo de ar para resfriamento ou velocidade.</p>
+            </div>
+        </div>
+        <section id="performance" class="performance-section">
+            <div class="performance-header">
+                <span class="performance-tag">Engenharia de Pista</span>
+                <h2>DNA das Pistas, Alma AMG</h2>
+            </div>
+        
+            <div class="performance-grid">
+                <div class="perf-item">
+                    <div class="perf-circle">
+                        <span class="perf-value">3.6s</span>
+                    </div>
+                    <h4>0 a 100 km/h</h4>
+                    <p>Aceleração explosiva controlada pela transmissão AMG SPEEDSHIFT DCT de 7 marchas.</p>
+                </div>
+        
+                <div class="perf-item">
+                    <div class="perf-circle">
+                        <span class="perf-value">318</span>
+                    </div>
+                    <h4>KM/H</h4>
+                    <p>Velocidade máxima limitada apenas pela física, com estabilidade aerodinâmica ativa.</p>
+                </div>
+        
+                <div class="perf-item">
+                    <div class="perf-circle">
+                        <span class="perf-value">700</span>
+                    </div>
+                    <h4>NM DE TORQUE</h4>
+                    <p>Força disponível quase instantaneamente graças aos turbos posicionados dentro do "V" do motor.</p>
+                </div>
+            </div>
+        
+            <div class="performance-footer-text">
+                <p><i class="fas fa-info-circle"></i> Cada motor é montado à mão por um único mestre artesão, seguindo a filosofia <strong>"Um Homem, Um Motor"</strong>.</p>
+            </div>
+        </section>
+    </section>
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2 class="footer-logo">Mercedes-Benz</h2>
+                <p>O melhor ou nada.</p>
+            </div>
+    
+            <div class="footer-links">
+                <h4>Modelos</h4>
+                <ul>
+                    <li><a href="class-g.html">Classe G</a></li>
+                    <li><a href="classe-gt.html">AMG GT</a></li>
+                    <li><a href="mercedes-eqs.html">EQS Sedan</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-social">
+                <h4>Siga a Estrela</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mercedes-Benz Brasil. Desenvolvido para entusiastas.</p>
+            <a href="#" class="back-to-top"><i class="fas fa-chevron-up"></i></a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
